@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한국인이 좋아하는 노래 장르</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .bar {
+            height: 40px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            transition: width 1s ease-in-out;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            position: relative;
+            overflow: hidden;
+            background-image: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+        }
+        .bar-label {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 1rem;
+            color: white;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+        .bar-value {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            right: 1rem;
+            color: #1e1e1e;
+            font-weight: 700;
+            background-color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1);
+        }
+        /* Custom colors for each bar */
+        .bar-1 { background-image: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%); } /* 발라드 */
+        .bar-2 { background-image: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%); } /* 댄스 */
+        .bar-3 { background-image: linear-gradient(135deg, #34d399 0%, #10b981 100%); } /* 힙합 */
+        .bar-4 { background-image: linear-gradient(135deg, #f472b6 0%, #ec4899 100%); } /* R&B */
+        .bar-5 { background-image: linear-gradient(135deg, #f97316 0%, #ea580c 100%); } /* 트로트 */
+        .bar-6 { background-image: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); } /* 인디 */
+    </style>
+</head>
+<body class="bg-gray-100 p-8 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl w-full max-w-4xl mx-auto border border-gray-200">
+        <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-4">한국인이 가장 좋아하는 노래 장르</h1>
+        <p class="text-center text-gray-500 mb-8 md:mb-12">2024년 음원 플랫폼 빅데이터 및 설문조사를 바탕으로 한 순위입니다.</p>
+
+        <div class="space-y-6">
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 w-12 text-center text-lg font-bold text-gray-700">1위</div>
+                <div class="bar bar-1" style="width: 100%;">
+                    <span class="bar-label">발라드</span>
+                    <span class="bar-value">95%</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 w-12 text-center text-lg font-bold text-gray-700">2위</div>
+                <div class="bar bar-2" style="width: 85%;">
+                    <span class="bar-label">댄스</span>
+                    <span class="bar-value">85%</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 w-12 text-center text-lg font-bold text-gray-700">3위</div>
+                <div class="bar bar-3" style="width: 70%;">
+                    <span class="bar-label">힙합</span>
+                    <span class="bar-value">70%</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 w-12 text-center text-lg font-bold text-gray-700">4위</div>
+                <div class="bar bar-4" style="width: 60%;">
+                    <span class="bar-label">R&B/소울</span>
+                    <span class="bar-value">60%</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 w-12 text-center text-lg font-bold text-gray-700">5위</div>
+                <div class="bar bar-5" style="width: 55%;">
+                    <span class="bar-label">트로트</span>
+                    <span class="bar-value">55%</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 w-12 text-center text-lg font-bold text-gray-700">6위</div>
+                <div class="bar bar-6" style="width: 40%;">
+                    <span class="bar-label">인디</span>
+                    <span class="bar-value">40%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 md:mt-12 text-center text-gray-500 text-sm">
+            <p>* 위 데이터는 일반적인 경향을 나타내는 가상의 통계 자료입니다.</p>
+            <p>실제 순위는 조사 기관 및 시점에 따라 달라질 수 있습니다.</p>
+        </div>
+    </div>
+</body>
+</html>
